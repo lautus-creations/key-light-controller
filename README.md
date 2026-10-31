@@ -42,7 +42,7 @@ By [Lautus Creations](https://lautuscreations.com). Project page and build log: 
 
 ## Hardware
 
-Controller PCB rev 0.2.
+Controller PCB rev 0.3.
 
 | Function | Part |
 |---|---|

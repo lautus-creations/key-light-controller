@@ -20,6 +20,7 @@ body:
     attributes:
       label: Controller board
       options:
+        - PCB rev 0.3
         - PCB rev 0.2
         - PCB rev 0.1
         - Other (describe below)

@@ -1,6 +1,6 @@
 # Controller Enclosure (PCB build)
 
-Enclosure for the rev 0.2 controller PCB and the MSP3526 display. A STEP model of the full assembly is attached to the GitHub release.
+Enclosure for the rev 0.2 and 0.3 controller PCBs and the MSP3526 display. A STEP model of the full assembly is attached to the GitHub release.
 
 | File | Description |
 |---|---|

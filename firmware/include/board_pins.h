@@ -3,7 +3,7 @@
 
 #pragma once
 /*
- * board_pins.h - GPIO assignments, PCB rev 0.1 and 0.2 (same pinout), ESP32-S3-DevKitC-1.
+ * board_pins.h - GPIO assignments, PCB rev 0.1 to 0.3 (same pinout), ESP32-S3-DevKitC-1.
  * Do not hardcode pin numbers anywhere else.
  */
 

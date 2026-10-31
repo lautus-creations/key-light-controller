@@ -19,8 +19,8 @@ There are two BOMs:
 
 | File | Contents | Use |
 |---|---|---|
-| [`hardware/gerber/CCTRL_rev0.2_BOM_*.xlsx`](../hardware/gerber/) | Every part on the board, as exported from EasyEDA, with LCSC part numbers | Upload to JLCPCB with the gerbers and pick-and-place file |
-| [`hardware/bom/CCTRL_rev0.2_BOM_hand-assembly.csv`](../hardware/bom/) | Through-hole parts, the DevKit socket headers, and everything off the board | Order the parts you will fit yourself from LCSC (part numbers given) or any distributor |
+| [`hardware/gerber/CCTRL_rev0.3_BOM_*.xlsx`](../hardware/gerber/) | Every part on the board, as exported from EasyEDA, with LCSC part numbers | Upload to JLCPCB with the gerbers and pick-and-place file |
+| [`hardware/bom/CCTRL_rev0.3_BOM_hand-assembly.csv`](../hardware/bom/) | Through-hole parts, the DevKit socket headers, and everything off the board | Order the parts you will fit yourself from LCSC (part numbers given) or any distributor |
 
 The hand-assembly BOM marks the test points and expansion headers as optional. The enclosure is printed from [`hardware/mechanical/enclosure/pcb/`](../hardware/mechanical/enclosure/pcb/) and needs M3 heat-set inserts, standoffs and screws (see [section 7](#7-enclosure)).
 
@@ -32,7 +32,7 @@ The DevKit sits in two 1×22 female headers with rows **25.4 mm (1.0 in)** apart
 
 ## 2. Order the PCB
 
-1. Upload `CCTRL_rev0.2_gerber_*.zip` to JLCPCB. Choose 1 oz outer copper or heavier; the current ratings assume 1 oz.
+1. Upload `CCTRL_rev0.3_gerber_*.zip` to JLCPCB. Choose 1 oz outer copper or heavier; the current ratings assume 1 oz.
 2. Enable assembly and upload the BOM and pick-and-place files from `hardware/gerber/`.
 3. **Deselect MCU-U1 (the DevKit)** in the assembly part list. It is in the BOM so the footprint has a part number; the DevKit is socketed by hand.
 4. Through-hole parts can be assembled by JLCPCB or deselected and soldered by hand. Order anything you deselect, and the off-board parts, from the hand-assembly BOM.
@@ -52,7 +52,7 @@ The DevKit sits in two 1×22 female headers with rows **25.4 mm (1.0 in)** apart
 
 | Designator | Function |
 |---|---|
-| IN-CN1 | 24 V input, 5.08 mm terminal block |
+| IN-CN1 | 24 V input, 5.08 mm terminal block. Wire entries face the top edge of the board; polarity is marked on the silkscreen |
 | IN-F1 | Input fuse holder (ATM mini blade) |
 | PA-CN1, PB-CN1, PC-CN1 | Panel outputs, 3.81 mm: pin 1 +24 V, pin 2 warm −, pin 3 cool − |
 | PA-F1, PB-F1, PC-F1 | Panel fuse holders (Nano2) |
