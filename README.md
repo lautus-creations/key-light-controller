@@ -42,7 +42,7 @@ By [Lautus Creations](https://lautuscreations.com). Project page and build log: 
 
 ## Hardware
 
-Controller PCB rev 0.3.
+Controller PCB rev 0.3. Rev 0.1 is the only revision that has been built; see [What has been built](hardware/README.md#what-has-been-built).
 
 | Function | Part |
 |---|---|
