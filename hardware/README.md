@@ -50,16 +50,16 @@ Up to 2.4 A per panel and 6 A total. Fuse caps: 3 A per panel, 7.5 A at the inpu
 | Rev | Changes |
 |---|---|
 | 0.3 | Silkscreen labels on the I2C headers. Input terminal block IN-CN1 rotated 180° so its wire entries face the top edge of the board, clear of the fuse holder. Same parts, nets and pinout as rev 0.2. |
-| 0.2 | Two footprint fixes found in rev 0.1 testing: the 24 V input terminal footprint was rotated 90°, and the DevKit socket rows were about 2 mm too narrow. Same parts, nets and pinout as rev 0.1. |
+| 0.2 | Two footprint fixes found in rev 0.1 testing: the 24 V input terminal footprint was rotated 90°, tying the wrong pins together for the specified part, and the DevKit socket rows were about 2 mm too narrow. Same parts, nets and pinout as rev 0.1. |
 | 0.1 | First board. |
 
 ### Rev 0.1 boards
 
-![The rev 0.1 controller board assembled, with the ESP32-S3 DevKit fitted in its socket headers.](../docs/images/photos/board-rev0.1-assembled.jpg)
+![A rev 0.1 board with the DevKit seated and the DORABO input terminal block fitted at IN-CN1.](../docs/images/photos/board-rev0.1-assembled.jpg)
 
-![The same board with the DevKit removed, showing the empty socket headers and the area the module covers.](../docs/images/photos/board-rev0.1-bare.jpg)
+![A rev 0.1 board with the DevKit removed, showing the empty socket headers and the area the module covers.](../docs/images/photos/board-rev0.1-bare.jpg)
 
-Two things in these photos are rev 0.1 faults and should not be copied. The input terminal block is a substitute, chosen because it happened to fit pads whose footprint was rotated 90°; with the connector the BOM specifies, those pads would have tied +24 V straight to ground. And the DevKit socket rows are about 2 mm too narrow, so the header pins are bent and offset to span them. Both are corrected in rev 0.2, so a board built from the files here will differ from these photos at the input connector and at the DevKit socket.
+Rev 0.1 cannot be built from this repository, so these are a record rather than a reference. In the first photo IN-CN1 carries the DORABO part the BOM calls for, in the orientation rev 0.3 uses. In the second it carries a pluggable block fitted in its place, because the rev 0.1 footprint tied the wrong pins together for the DORABO and that connector's pinout suited the rev 0.1 pads as they were manufactured by the fab house. The rev 0.1 DevKit socket rows are also about 2 mm too narrow, so those header pins are bent and offset to span them. Both faults were fixed in rev 0.2.
 
 ## Display
 

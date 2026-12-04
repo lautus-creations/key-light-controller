@@ -48,13 +48,15 @@ The DevKit sits in two 1×22 female headers with rows **25.4 mm (1.0 in)** apart
 3. Fit the fuses: the ATM blade fuse in IN-F1 and a Nano2 fuse in each of PA-F1, PB-F1 and PC-F1. Size them from the [fuse table](../README.md#ratings-and-fuse-selection).
 4. Leave the DevKit and display off for now.
 
-![A finished controller board with the ESP32-S3 DevKit seated in its socket headers, all three panel terminal blocks fitted and the fuses in place.](images/photos/board-rev0.1-assembled.jpg)
+![A rev 0.1 controller board with the ESP32-S3 DevKit seated in its socket headers, the DORABO input terminal block at IN-CN1 and all three panel outputs fitted.](images/photos/board-rev0.1-assembled.jpg)
+
+Both photos on this page are rev 0.1 boards, the only revision that has been built. Rev 0.1 cannot be built from this repository; the files here are rev 0.3. The input block above, the green one with the orange levers, is the DORABO part the BOM calls for, in the orientation a rev 0.3 board uses, so this is the closer match to what you are assembling.
 
 ### Board reference
 
-![The same board with the DevKit removed, showing the empty socket headers and every silkscreen designator on the board.](images/photos/board-rev0.1-bare.jpg)
+![A rev 0.1 board with the DevKit removed, showing the empty socket headers and the silkscreen designators named in the table below.](images/photos/board-rev0.1-bare.jpg)
 
-Both photos are rev 0.1 boards, which is the only revision that has been built. Two things in them differ from the board you will receive, and neither should be copied. IN-CN1 is a substitute terminal block, fitted because the rev 0.1 footprint was rotated 90°; on your board that footprint is correct and the wire entries face the top edge as the table below says. And the rev 0.1 DevKit socket rows are about 2 mm too narrow, so those header pins are bent and offset to span them; yours should seat straight in a 25.4 mm span. Both faults are described in [What has been built](../hardware/README.md#what-has-been-built).
+The DevKit is out so every designator in the table below can be found on the board. Two things on this particular board are rev 0.1 faults that yours will not have. IN-CN1 carries a pluggable terminal block instead of the DORABO part, because the rev 0.1 footprint tied the wrong pins together for the DORABO and this connector's pinout suited the rev 0.1 pads as they were manufactured by the fab house. And the DevKit socket rows are about 2 mm too narrow, so those header pins are bent and offset to span them; yours should seat straight in a 25.4 mm span. Both were fixed in rev 0.2. Background is in [What has been built](../hardware/README.md#what-has-been-built).
 
 | Designator | Function |
 |---|---|
