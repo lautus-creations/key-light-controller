@@ -126,7 +126,7 @@ MCU-CN1 is mirrored relative to the display's pin order: **board pin N connects 
 
 ## 6. Flash the Firmware
 
-Flash before closing the enclosure. The DevKit's native USB port (labeled **USB** on most boards) carries both flashing and the serial console. The DevKit can be powered from USB alone for flashing; the panels need 24 V.
+The DevKit's native USB port (labeled **USB** on most boards) carries both flashing and the serial console. The rear panel has a slot over that port, so a finished unit can be reflashed with the case closed. Flashing before the enclosure goes together is still easier the first time. The DevKit can be powered from USB alone for flashing; the panels need 24 V.
 
 ### Prebuilt binary
 
@@ -172,7 +172,7 @@ Hardware:
 1. Press the heat-set inserts into the case, screen panel and PCB plate panel.
 2. Mount the PCB on the PCB plate panel with four socket head screws, with the M3 × 6 mm standoffs between the plate and the board.
 3. Fit the three GX12-3 sockets to the rear panel and wire each to its panel output plug: socket pin 1 to plug pin 1 (+24 V), pin 2 to pin 2 (warm −), pin 3 to pin 3 (cool −). Use wire rated for the panel fuse; 20 AWG covers every allowed fuse.
-4. Fit the 24 V DC jack and power switch to the rear panel and wire them to IN-CN1, with the switch in the +24 V lead. Check that the jack's current rating covers the input fuse you fit.
+4. Fit the 24 V DC jack and power switch to the rear panel and wire them to IN-CN1, with the switch in the +24 V lead. The jack goes in the 11 mm round hole; pick its barrel size to match the plug on the supply you are using. The switch goes in the 19.8 × 12.8 mm cutout, which takes a standard 19 × 13 mm rocker. Check that the jack's current rating covers the input fuse you fit.
 5. Fit the display to the screen panel with four socket head screws and connect the harness.
 6. Screw the screen panel, rear panel and PCB plate panel to the case with the twelve flat head screws.
 
